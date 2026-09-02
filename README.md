@@ -342,6 +342,7 @@ scout-plugin/
     research-queue.md       -- Research run log (thin)
     scout-mistake-audit.md  -- Error-pattern log written by dreaming
     review-queue.md         -- Claims waiting on user verification
+    signals.md              -- Recurring untracked themes (off by default; enable with signal_mining.enabled in scout-config.yaml)
   action-items/             -- Daily action items
     archive/                -- Older-than-7-days action items
     meeting-prep/           -- Auto-generated meeting prep docs

@@ -58,6 +58,12 @@ off_peak:
   start: 23
   end: 6
 
+# Second mining pass — records recurring themes no plan tracks, and asks once a
+# theme has been seen from three separate sources. Off by default; it counts and
+# asks, never promotes a signal into work. See phases/core/signal-mining.md.
+signal_mining:
+  enabled: false
+
 # Whether Scout keeps itself up to date. Set during /scout-setup; toggle via
 # /scout-update. When enabled, a scheduled run applies sidecar-clean upgrades
 # and notifies you on conflict (auto-apply ships in a later version).
